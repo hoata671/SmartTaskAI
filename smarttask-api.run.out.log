@@ -1,0 +1,17 @@
+Building...
+fail: Microsoft.Extensions.Hosting.Internal.Host[11]
+      Hosting failed to start
+      System.TimeoutException: A timeout occurred after 30013ms selecting a server using CompositeServerSelector{ Selectors = ReadPreferenceServerSelector{ ReadPreference = { Mode : Primary } }, LatencyLimitingServerSelector{ AllowedLatencyRange = 00:00:00.0150000 }, OperationsCountServerSelector }. Client view of cluster state is { ClusterId : "1", Type : "Unknown", State : "Disconnected", Servers : [] }.
+         at MongoDB.Driver.Core.Operations.RetryableReadOperationExecutor.Execute[TResult](OperationContext operationContext, IRetryableReadOperation`1 operation, RetryableReadContext context)
+         at MongoDB.Driver.Core.Operations.ReadCommandOperation`1.Execute(OperationContext operationContext, RetryableReadContext context)
+         at MongoDB.Driver.Core.Operations.ListCollectionsOperation.Execute(OperationContext operationContext, RetryableReadContext context)
+         at MongoDB.Driver.Core.Operations.ListCollectionsOperation.Execute(OperationContext operationContext, IReadBinding binding)
+         at MongoDB.Driver.OperationExecutor.ExecuteReadOperation[TResult](OperationContext operationContext, IClientSessionHandle session, IReadOperation`1 operation, ReadPreference readPreference, Boolean allowChannelPinning)
+         at MongoDB.Driver.MongoDatabase.ExecuteReadOperation[TResult](IClientSessionHandle session, IReadOperation`1 operation, ReadPreference explicitReadPreference, Nullable`1 timeout, CancellationToken cancellationToken)
+         at MongoDB.Driver.MongoDatabase.ListCollectionNames(IClientSessionHandle session, ListCollectionNamesOptions options, CancellationToken cancellationToken)
+         at MongoDB.Driver.MongoDatabase.ListCollectionNames(ListCollectionNamesOptions options, CancellationToken cancellationToken)
+         at SmartTaskAI.API.Data.MongoDbIndexInitializer.EnsureCollectionAsync(String collectionName, BsonDocument validator, CancellationToken cancellationToken) in C:\Users\Admin\Desktop\Lang_Quy_Duc\Demo\SmartTaskAI.API\Data\MongoDbIndexInitializer.cs:line 64
+         at SmartTaskAI.API.Data.MongoDbIndexInitializer.EnsureCollectionsAsync(CancellationToken cancellationToken) in C:\Users\Admin\Desktop\Lang_Quy_Duc\Demo\SmartTaskAI.API\Data\MongoDbIndexInitializer.cs:line 33
+         at SmartTaskAI.API.Data.MongoDbIndexInitializer.StartAsync(CancellationToken cancellationToken) in C:\Users\Admin\Desktop\Lang_Quy_Duc\Demo\SmartTaskAI.API\Data\MongoDbIndexInitializer.cs:line 22
+         at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+         at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)

@@ -1,0 +1,26 @@
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5027
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\Admin\Desktop\Lang_Quy_Duc\Demo\SmartTaskAI.API
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: System.Net.Http.HttpClient.IOpenAIClient.LogicalHandler[100]
+      Start processing HTTP request POST https://api.openai.com/v1/responses
+info: System.Net.Http.HttpClient.IOpenAIClient.ClientHandler[100]
+      Sending HTTP request POST https://api.openai.com/v1/responses
+info: System.Net.Http.HttpClient.IOpenAIClient.ClientHandler[101]
+      Received HTTP response headers after 7968.1971ms - 200
+info: System.Net.Http.HttpClient.IOpenAIClient.LogicalHandler[101]
+      End processing HTTP request after 7974.8993ms - 200
+info: System.Net.Http.HttpClient.IOpenAIClient.LogicalHandler[100]
+      Start processing HTTP request POST https://api.openai.com/v1/responses
+info: System.Net.Http.HttpClient.IOpenAIClient.ClientHandler[100]
+      Sending HTTP request POST https://api.openai.com/v1/responses
+info: System.Net.Http.HttpClient.IOpenAIClient.ClientHandler[101]
+      Received HTTP response headers after 2530.6019ms - 200
+info: System.Net.Http.HttpClient.IOpenAIClient.LogicalHandler[101]
+      End processing HTTP request after 2530.7761ms - 200

@@ -1,0 +1,16 @@
+# SmartTask AI requirements
+
+Node.js >= 18
+npm >= 10
+.NET SDK >= 8.0
+MongoDB Atlas account
+OpenAI API key
+SMTP account optional, required only for email reminders
+
+# Main frontend packages are installed by:
+# cd frontend
+# npm install
+
+# Main backend packages are restored by:
+# cd SmartTaskAI.API
+# dotnet restore
